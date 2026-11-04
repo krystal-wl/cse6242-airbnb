@@ -58,6 +58,7 @@ from strfair.models import (  # noqa: F401
     make_elastic_net,
     make_random_forest,
 )
+from strfair.tourist import ATTRACTIONS, tourist_features  # noqa: F401
 from strfair.prep import CityData, build, fingerprint, impute_sizes, prepare  # noqa: F401
 
 __version__ = "0.2.0"
