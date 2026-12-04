@@ -1,10 +1,5 @@
 """September OOF MAE(log) for the locked EN / RF hyperparameters.
 
-Uses host GroupKFold(5), same builders as score_listings.py.
-Does not re-tune; only evaluates ENET_PARAMS / RF_PARAMS on Sept snapshots.
-
-Run:  python scripts/eval_sept_mae.py
-      python scripts/eval_sept_mae.py new-york-city jersey-city
 """
 from __future__ import annotations
 

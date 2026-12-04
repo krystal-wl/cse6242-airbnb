@@ -1,14 +1,7 @@
-"""Label reliability tables for the report: agreement, June→Sept stability, demand proxies.
+"""Label reliability tables 
 
 Uses locked EN/RF params, host GroupKFold(5) OOF prices (same as score_listings.py).
-Writes:
-  docs/eda/label_agreement.csv
-  docs/eda/label_stability.csv
-  docs/eda/label_demand.csv
-  data/results/scores/<city>_<snapshot>.csv  (reuse for build_scored later)
 
-Run:  python -u scripts/eval_label_validation.py
-      python -u scripts/eval_label_validation.py jersey-city
 """
 from __future__ import annotations
 
